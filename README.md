@@ -1,8 +1,10 @@
-# Leeon Passi · Applied AI Architect
+# Leeon Passi · Applied AI Architecture
 
-I build AI systems for enterprise service teams. My current work connects ServiceNow workflows to Python services for model routing, human review and evidence retrieval.
+I’m a **Partner Technology Architect at ServiceNow** in Global Partners & Channels. I work with global systems integrators to design agentic workflows and decide where AI can change how they deliver services.
 
-I’m especially interested in what happens when a model goes offline, a release lacks evidence or a correct answer applies to the wrong device.
+I started in warehouse and transportation systems at **Blue Yonder**, then worked with consulting and technology partners at **Celonis** to build process mining offerings. That experience shapes the question I start with today. When an AI system encounters an exception, who has the evidence and authority to act?
+
+These personal projects explore that question in three places — an incident handoff, a release review and a technician’s search for the right repair instructions.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [Explore my repositories](https://github.com/leeonpassi?tab=repositories)
 
