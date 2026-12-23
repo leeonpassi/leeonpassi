@@ -6,11 +6,9 @@ I started in warehouse and transportation systems at **Blue Yonder**, then worke
 
 [Connect on LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [Browse my repositories](https://github.com/leeonpassi?tab=repositories)
 
-## [Run a Now Assist partner workshop ↗](https://leeonpassi.github.io/Now-Assist-AI-Agents-list/)
+## [Explore the Now Assist AI agent and workflow catalog ↗](https://leeonpassi.github.io/Now-Assist-AI-Agents-list/)
 
-Start with a question your customer can answer. *When a ticket lands in the wrong queue, how long does it take to reach the right team?*
-
-I adapted a [community catalog](https://github.com/vwchen/Now-Assist-AI-Agents-list) into a browser guide for partner teams. Choose one of seven priorities, shortlist workflows and download a brief with next steps and a measure of success. You can use the guide without a ServiceNow instance.
+I adapted the [Australia Patch 3 community catalog](https://github.com/vwchen/Now-Assist-AI-Agents-list) so you can search the entire list, trace agents to workflows and filter by application or voice capability. Customize descriptions, add entries and save your own offline edition.
 
 ## Try a workflow in ServiceNow
 
@@ -32,6 +30,6 @@ These are personal projects built with the Now SDK, native ServiceNow AI Agents 
 
 ### How I test the apps
 
-I tested the 11 workflows on a development instance with administrator access. For each one, I opened a live record, ran the agent, checked its tool executions and read back the saved recommendation. The apps keep the recommendation in their own scope and leave the source record unchanged. Test access with your intended user roles before a workshop.
+I tested the 11 workflows on a development instance with administrator access. For each one, I opened a live record, ran the agent, checked its tool executions and read back the saved recommendation. The apps keep the recommendation in their own scope and leave the source record unchanged. Test access with your intended user roles before a demo.
 
 If you find a failure, open an issue in the relevant repository with the steps to reproduce it. Please leave out customer data and credentials.
