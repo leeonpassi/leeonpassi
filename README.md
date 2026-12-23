@@ -4,38 +4,34 @@ I’m a **Partner Technology Architect at ServiceNow** in Global Partners & Chan
 
 I started in warehouse and transportation systems at **Blue Yonder**, then worked with consulting and technology partners at **Celonis** to build process mining offerings. That experience shapes the question I start with today. When an AI system encounters an exception, who has the evidence and authority to act?
 
-These personal projects explore that question in three places — an incident handoff, a release review and a technician’s search for the right repair instructions.
+[Connect on LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [Browse my repositories](https://github.com/leeonpassi?tab=repositories)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [Explore my repositories](https://github.com/leeonpassi?tab=repositories)
+## [Run a Now Assist partner workshop ↗](https://leeonpassi.github.io/Now-Assist-AI-Agents-list/)
 
-## Three architecture decisions you can test
+Start with a question your customer can answer. *When a ticket lands in the wrong queue, how long does it take to reach the right team?*
 
-### [Where can this incident go?](https://github.com/leeonpassi/sn-incident-router)
+I adapted a [community catalog](https://github.com/vwchen/Now-Assist-AI-Agents-list) into a browser guide for partner teams. Choose one of seven priorities, shortlist workflows and download a brief with next steps and a measure of success. You can use the guide without a ServiceNow instance.
 
-A shift lead needs a handoff when a provider is unavailable. The gateway evaluates data classification before selecting a model. Restricted text stays on the local route, even during an outage.
+## Try a workflow in ServiceNow
 
-**Try it** — Simulate provider failure and replay the same request. Inspect the circuit breaker, request budget and saved result.
+These are personal projects built with the Now SDK, native ServiceNow AI Agents and Now Assist. Each link opens the installation guide and XML update set. Use a development instance with the required plugins, permissions and records.
 
-[Routing architecture](https://github.com/leeonpassi/sn-incident-router/blob/main/docs/ARCHITECTURE.md) · [Failure tests](https://github.com/leeonpassi/sn-incident-router/blob/main/test_app.py)
+| Who’s working? | What do they need to decide? | App |
+| --- | --- | --- |
+| Dispatch lead | Which team resolved similar incidents? | [Incident Router](https://github.com/leeonpassi/sn-incident-router/tree/main/agentic) |
+| Change manager | What evidence is missing before the advisory board meets? | [Change Review](https://github.com/leeonpassi/sn-change-review/tree/main/agentic) |
+| Field technician | Which procedure should I check before the site visit? | [Runbook Search](https://github.com/leeonpassi/sn-runbook-search/tree/main/agentic) |
+| Contact center supervisor | Which moment in the call deserves a coaching review? | [Voice AI Assurance](https://github.com/leeonpassi/sn-voice-ai-assurance/tree/main/agentic) |
+| Customer support specialist | What coverage can I confirm for the customer? | [Entitlement Evidence](https://github.com/leeonpassi/sn-entitlement-evidence/tree/main/agentic) |
+| Escalation coordinator | What does the next team need for this escalation? | [Agent Interoperability Hub](https://github.com/leeonpassi/sn-agent-interoperability-hub/tree/main/agentic) |
+| Knowledge editor | Which expiring article should I revise first? | [Editorial Replay](https://github.com/leeonpassi/sn-editorial-replay/tree/main/agentic) |
+| Data steward | Which missing account link or date should I investigate? | [Enterprise Data Intelligence](https://github.com/leeonpassi/sn-enterprise-data-intelligence/tree/main/agentic) |
+| AI reliability analyst | Where did this workflow first need intervention? | [Agent Assurance Studio](https://github.com/leeonpassi/sn-agent-assurance-studio/tree/main/agentic) |
+| Engineering lead | How does this run compare with recent execution times? | [Autonomous Engineering Benchmark](https://github.com/leeonpassi/sn-autonomous-engineering-benchmark/tree/main/agentic) |
+| AI release manager | Do recent outcomes support a wider rollout? | [Agent Release Gate](https://github.com/leeonpassi/sn-agent-release-gate/tree/main/agentic) |
 
-### [Can this release go to review?](https://github.com/leeonpassi/sn-change-review)
+### How I test the apps
 
-A change coordinator needs to know whether a build has a recent rollback rehearsal. Two LangGraph workers evaluate service impact and rollback evidence. Missing evidence pauses the workflow for a reviewer. Change approval stays in ServiceNow.
+I tested the 11 workflows on a development instance with administrator access. For each one, I opened a live record, ran the agent, checked its tool executions and read back the saved recommendation. The apps keep the recommendation in their own scope and leave the source record unchanged. Test access with your intended user roles before a workshop.
 
-**Try it** — Restart the service while a review is pending. Submit two decisions and see why only one succeeds.
-
-[State machine](https://github.com/leeonpassi/sn-change-review/blob/main/docs/ARCHITECTURE.md) · [ServiceNow integration](https://github.com/leeonpassi/sn-change-review/blob/main/docs/NOW-SDK.md)
-
-### [Which instruction fits this printer?](https://github.com/leeonpassi/sn-runbook-search)
-
-The same fault code points to different trays on two firmware versions. The search service filters passages before combining BM25 and vector rankings. Each result includes a source revision, exact quote and character offsets.
-
-**Try it** — Compare E17 on v1 and v2, then ask about E99. Inspect when the system declines to answer.
-
-[Retrieval design](https://github.com/leeonpassi/sn-runbook-search/blob/main/docs/ARCHITECTURE.md) · [Evaluation cases](https://github.com/leeonpassi/sn-runbook-search/blob/main/evaluate.py) · [MiniLM results](https://github.com/leeonpassi/sn-runbook-search/blob/main/learned.txt)
-
-## How I validate the work
-
-Each repository pairs a scoped Now SDK application with a containerized FastAPI service. The tests use synthetic data and cover API behavior, state across container replacement and compiled ServiceNow scripts with simulated platform APIs. Live instance validation remains separate.
-
-I welcome issues with reproducible failure cases, especially around access boundaries, recovery and retrieval quality.
+If you find a failure, open an issue in the relevant repository with the steps to reproduce it. Please leave out customer data and credentials.
