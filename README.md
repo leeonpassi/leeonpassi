@@ -1,14 +1,24 @@
-# Leeon Passi · Applied AI Architecture
+# Leeon Passi
 
-I’m a **Partner Technology Architect at ServiceNow** in Global Partners & Channels. I work with global systems integrators to design agentic workflows and decide where AI can change how they deliver services.
+**Partner Technology Architect at ServiceNow** · [LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [All repositories](https://github.com/leeonpassi?tab=repositories)
 
-I started in warehouse and transportation systems at **Blue Yonder**, then worked with consulting and technology partners at **Celonis** to build process mining offerings. That experience shapes the question I start with today. When an AI system encounters an exception, who has the evidence and authority to act?
+I work with global systems integrators to design AI services their teams can deliver and support. I started in warehouse and transportation systems at Blue Yonder, then helped partners build process mining offerings at Celonis. Both roles taught me to look closely at handoffs. When a ticket changes hands, what does the next person need to know?
 
-[Connect on LinkedIn](https://www.linkedin.com/in/leeonpassi/) · [Browse my repositories](https://github.com/leeonpassi?tab=repositories)
+I use these personal projects to test answers in code.
 
-## [Explore the Now Assist AI agent and workflow catalog ↗](https://leeonpassi.github.io/Now-Assist-AI-Agents-list/)
+## Where to start
 
-I adapted the [Australia Patch 3 community catalog](https://github.com/vwchen/Now-Assist-AI-Agents-list) so you can search the entire list, trace agents to workflows and filter by application or voice capability. Customize descriptions, add entries and save your own offline edition.
+- **Exploring a use case?** [Open the ServiceNow AI agent catalog](https://leeonpassi.github.io/Now-Assist-AI-Agents-list/). Search by task, persona or workflow, then check roles and release documentation. Brazil opens by default. I extended [vwchen’s original list](https://github.com/vwchen/Now-Assist-AI-Agents-list) with release comparisons and editable offline copies. [View my fork](https://github.com/leeonpassi/Now-Assist-AI-Agents-list).
+- **Building a demo?** Pick a role in the ServiceNow table below. The links go straight to the native ServiceNow apps.
+- **Studying agent design?** Explore the [applied AI labs](#applied-ai-labs) for examples of retrieval, checkpoints and human review.
+
+## Applied AI labs
+
+| Project | What to look for |
+| --- | --- |
+| [Smart Claims Lab](https://github.com/leeonpassi/smart-claims-lab) | How a LangGraph workflow pauses for a reviewer and resumes from a checkpoint. |
+| [Loan Underwriting Copilot](https://github.com/leeonpassi/loan-underwriting-copilot) | How an educational lending example combines document retrieval with deterministic checks. |
+| [Flowise catalog assistant](https://github.com/leeonpassi/ornativa-flowise) | How a conversational assistant retrieves relevant products with FAISS. |
 
 ## Try a workflow in ServiceNow
 
@@ -33,3 +43,18 @@ These are personal projects built with the Now SDK, native ServiceNow AI Agents 
 I tested the 11 workflows on a development instance with administrator access. For each one, I opened a live record, ran the agent, checked its tool executions and read back the saved recommendation. The apps keep the recommendation in their own scope and leave the source record unchanged. Test access with your intended user roles before a demo.
 
 If you find a failure, open an issue in the relevant repository with the steps to reproduce it. Please leave out customer data and credentials.
+
+## Learning and automation
+
+My [21-week agentic AI course notes and notebooks](https://github.com/leeonpassi/agentic-ai-course) document what I’ve tried as I learned. I also built two tools for keeping up with ServiceNow. [Daily Brief](https://github.com/leeonpassi/sn-daily-brief) turns RSS feeds into subscriber digests, and [YouTube Newsletter](https://github.com/leeonpassi/sn-youtube-newsletter) curates videos for further study.
+
+<details>
+<summary>Reference forks I study</summary>
+
+These projects belong to their original authors. I keep forks for comparison and learning.
+
+- **Evaluation and development** · [BrowserGym](https://github.com/leeonpassi/BrowserGym) · [Jev decision checks](https://github.com/leeonpassi/my-name-jev) · [Agent-to-agent retrieval](https://github.com/leeonpassi/a2a-xcc-via-autonmous-engineer)
+- **Data integration** · [Workflow Data Fabric](https://github.com/leeonpassi/WorkflowDataFabric) · [Type A edition](https://github.com/leeonpassi/WorkflowDataFabric-TypeA) · [School 360](https://github.com/leeonpassi/school_360_palantir)
+- **Learning experiences** · [AI Learning Day](https://github.com/leeonpassi/AILearningDay) · [Handwave](https://github.com/leeonpassi/handwave)
+
+</details>
